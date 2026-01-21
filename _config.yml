@@ -1,8 +1,15 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-remote_theme: just-the-docs
+title: VariantGPT Documentation
+description: VariantGPT End User FAQ
+remote_theme: just-the-docs/just-the-docs
 
-url: https://just-the-docs.github.io
+plugins:
+  - jekyll-remote-theme
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+collections:
+  docs:
+    output: true
+
+just_the_docs:
+  collections:
+    docs:
+      name: VariantGPT FAQ
