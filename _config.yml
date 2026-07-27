@@ -1,15 +1,79 @@
-title: VariantGPT Documentation
-description: VariantGPT End User FAQ
-remote_theme: just-the-docs/just-the-docs
+title: VariantGPT FAQ
+description: End-user documentation for VariantGPT — South Asian–aware clinical variant interpretation for trio, duo, and singleton germline cases.
+theme: just-the-docs
 
 plugins:
-  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
 
-collections:
-  docs:
-    output: true
+url: https://musicofthings.github.io
+baseurl: /variantgpt-faq
 
-just_the_docs:
-  collections:
-    docs:
-      name: VariantGPT FAQ
+aux_links:
+  "VariantGPT app repo":
+    - "https://github.com/musicofthings/variantgpt-trios"
+  "GitHub":
+    - "https://github.com/musicofthings/variantgpt-faq"
+
+footer_content: >-
+  VariantGPT is for <strong>research use only</strong> — non-diagnostic.
+  Human curator review and sign-off are required for every reportable decision.
+
+# Footer last edited timestamp
+last_edit_timestamp: true
+last_edit_time_format: "%b %e %Y at %I:%M %p"
+
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  tokenizer_separator: /[\s/]+/
+  rel_url: true
+  button: false
+
+heading_anchors: true
+
+nav_sort: case_insensitive
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+gh_edit_link: true
+gh_edit_link_text: "Edit this page on GitHub"
+gh_edit_repository: "https://github.com/musicofthings/variantgpt-faq"
+gh_edit_branch: "main"
+gh_edit_view_mode: "tree"
+
+color_scheme: light
+
+callouts_level: quiet
+callouts:
+  highlight:
+    color: yellow
+  important:
+    title: Important
+    color: blue
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: purple
+  warning:
+    title: Warning
+    color: red
+
+kramdown:
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  startings: []
+  blanklines: false
+  profile: false
