@@ -1,5 +1,6 @@
 ---
 title: Clinical Governance
+layout: default
 parent: VariantGPT FAQ
 nav_order: 6
 ---

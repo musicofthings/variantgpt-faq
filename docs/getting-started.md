@@ -1,5 +1,6 @@
 ---
 title: Getting Started
+layout: default
 parent: VariantGPT FAQ
 nav_order: 1
 ---

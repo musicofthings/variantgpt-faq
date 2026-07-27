@@ -1,5 +1,6 @@
 ---
 title: Security & Privacy
+layout: default
 parent: VariantGPT FAQ
 nav_order: 7
 ---

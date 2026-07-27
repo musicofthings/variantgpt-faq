@@ -6,6 +6,13 @@ plugins:
   - jekyll-seo-tag
   - jekyll-include-cache
 
+# Child FAQ pages omit an explicit layout; without this default Jekyll emits bare HTML (no theme CSS).
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
 url: https://musicofthings.github.io
 baseurl: /variantgpt-faq
 

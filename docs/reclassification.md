@@ -1,5 +1,6 @@
 ---
 title: South Asian Reclassification
+layout: default
 parent: VariantGPT FAQ
 nav_order: 4
 ---

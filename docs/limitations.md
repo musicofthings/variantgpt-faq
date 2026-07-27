@@ -1,5 +1,6 @@
 ---
 title: Limitations & Disclaimer
+layout: default
 parent: VariantGPT FAQ
 nav_order: 8
 ---

@@ -1,5 +1,6 @@
 ---
 title: Data Inputs
+layout: default
 parent: VariantGPT FAQ
 nav_order: 2
 ---
